@@ -1,0 +1,49 @@
+{
+  "anuncios": [
+    {
+      "id": "1",
+      "brand": "Hyundai",
+      "model": "HB20",
+      "km": 65000,
+      "category": "Hatch",
+      "year": 2018,
+      "price": 55000,
+      "imagem": "",
+      "contato": {
+        "nome": "",
+        "telefone": "",
+        "email": ""
+      }
+    },
+    {
+      "id": "2",
+      "brand": "Toyota",
+      "model": "Hilux",
+      "km": 100000,
+      "category": "Picape",
+      "year": 2019,
+      "price": 155000,
+      "imagem": "",
+      "contato": {
+        "nome": "",
+        "telefone": "",
+        "email": ""
+      }
+    },
+    {
+      "id": "f6d1",
+      "brand": "Sim",
+      "model": "Todos",
+      "category": "a",
+      "year": 123,
+      "km": 111,
+      "price": 123,
+      "imagem": "DASD",
+      "contato": {
+        "nome": "Ele",
+        "telefone": "44444444",
+        "email": "a@gmail.com"
+      }
+    }
+  ]
+}
